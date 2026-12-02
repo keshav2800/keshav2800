@@ -30,4 +30,6 @@ I build products end to end: the frontend, the backend, the onchain parts and th
 
 ### Reach me
 
-X [@keshavlabs](https://x.com/keshavlabs)
+[![Email](https://img.shields.io/badge/Email-keshavgarg8800%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:keshavgarg8800@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@keshavlabs-000000?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/keshavlabs)
+[![X](https://img.shields.io/badge/X-@keshavlabs-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/keshavlabs)
